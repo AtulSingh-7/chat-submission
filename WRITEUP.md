@@ -16,6 +16,5 @@ I used the AI to generate boilerplate Express.js routing, basic CRUD SQL queries
 ### 4. What’s missing, or what you’d do with another day?
 If I had another day, I would focus on the following:
 1. **Real-time Delivery:** Add a WebSocket or Server-Sent Events (SSE) layer to push new messages to connected clients instantly.
-2. **Read Receipts:** Implement a `message_reads` table (or column) to track when the other participant has viewed the message, updating the `GET /conversations` list to show unread badges.
-3. **Group Chat Expansion:** Relax the strictly-two-participant logic in the `conversations` table to allow creating rooms with 3+ members, which the current `conversation_participants` schema is already partially prepared to support.
-4. **Caching:** Introduce Redis to cache the output of `GET /conversations`, as computing the `lastMessage` for every conversation can become slow as the history grows.
+2. **Group Chat Expansion:** Relax the strictly-two-participant logic in the `conversations` table to allow creating rooms with 3+ members, which the current `conversation_participants` schema is already partially prepared to support.
+3. **Caching:** Introduce Redis to cache the output of `GET /conversations`, as computing the `lastMessage` for every conversation can become slow as the history grows.
